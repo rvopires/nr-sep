@@ -1,0 +1,74 @@
+/* Capa animada — NR 10 SEP.
+   Efeitos em código (nada de vídeo) sobre assets/fotos/capa-fundo.png (1670×941):
+   1) energia correndo pelos cabos da linha de transmissão, das torres até a eletricista;
+   2) sol do fim de tarde "respirando" e girando os raios;
+   3) luzes da subestação piscando;
+   4) notinhas musicais saindo do passarinho;
+   5) balão de fala da eletricista com frases em ciclo.
+   Coordenadas = da imagem; a camada segue o mesmo enquadramento da foto (cover, alinhada à direita).
+   Para desfazer: remova o <link> deste arquivo e o <script> sep-capa-animada.js do sessao-aprender.html. */
+.sc-fx { position: absolute; pointer-events: none; overflow: hidden; --u: 1px; }
+.sc-fx-svg { position: absolute; left: 0; top: 0; width: 100%; height: 100%; overflow: visible; }
+
+/* 1) energia nos cabos */
+.sc-pulso {
+  fill: none; stroke-linecap: round; stroke-width: 6;
+  stroke-dasharray: 60 940; stroke-dashoffset: 1000;
+  animation: scFlow 3.2s cubic-bezier(.45, 0, .55, 1) infinite;
+}
+.sc-pulso.t { stroke: #e6fffb; filter: drop-shadow(0 0 6px #5eead4) drop-shadow(0 0 14px #14B8A6); }
+.sc-pulso.y { stroke: #fff6d6; stroke-dasharray: 35 965; filter: drop-shadow(0 0 6px #FFC531) drop-shadow(0 0 12px #f59e0b); animation-duration: 4.4s; }
+@keyframes scFlow { from { stroke-dashoffset: 1000; } to { stroke-dashoffset: 0; } }
+
+/* 2) sol */
+.sc-sol { mix-blend-mode: screen; transform-box: fill-box; transform-origin: center; animation: scSol 4.5s ease-in-out infinite; }
+@keyframes scSol { 0%, 100% { opacity: .55; transform: scale(.92); } 50% { opacity: 1; transform: scale(1.08); } }
+.sc-raios { mix-blend-mode: screen; opacity: .5; transform-box: view-box; transform-origin: 300px 640px; animation: scGira 40s linear infinite; }
+@keyframes scGira { to { transform: rotate(360deg); } }
+
+/* 3) luzes da subestação */
+.sc-luz { fill: #fff3c4; transform-box: fill-box; transform-origin: center; filter: drop-shadow(0 0 8px #FFC531) drop-shadow(0 0 16px #ffb300); animation: scPisca 2.4s ease-in-out infinite; }
+.sc-luz.t { fill: #d5fff8; filter: drop-shadow(0 0 8px #5eead4) drop-shadow(0 0 14px #14B8A6); animation-duration: 1.8s; }
+@keyframes scPisca { 0%, 100% { opacity: .3; transform: scale(.75); } 50% { opacity: 1; transform: scale(1.2); } }
+
+/* 4) notinhas do passarinho */
+.sc-nota {
+  position: absolute; font: 900 calc(var(--u) * 30)/1 "Montserrat", sans-serif; color: #FFC531;
+  text-shadow: 0 0 calc(var(--u) * 6) rgba(255, 197, 49, .8), 0 calc(var(--u) * 2) 0 #0B2545;
+  opacity: 0; animation: scNota 3.6s ease-out infinite;
+}
+.sc-nota.n2 { color: #5eead4; text-shadow: 0 0 calc(var(--u) * 6) rgba(20, 184, 166, .8), 0 calc(var(--u) * 2) 0 #0B2545; animation-delay: 1.2s; }
+.sc-nota.n3 { animation-delay: 2.4s; font-size: calc(var(--u) * 24); }
+@keyframes scNota {
+  0% { opacity: 0; transform: translate(0, 0) rotate(-10deg) scale(.6); }
+  15% { opacity: 1; }
+  100% { opacity: 0; transform: translate(calc(var(--u) * -70), calc(var(--u) * -120)) rotate(14deg) scale(1.15); }
+}
+
+/* 5) balão de fala: à direita da cabeça, ponta para baixo e para a esquerda */
+.sc-fala {
+  position: absolute; right: 1.2%; bottom: 74%; width: max-content; max-width: calc(var(--u) * 250);
+  padding: calc(var(--u) * 12) calc(var(--u) * 18);
+  background: #fff; color: #0B2545; border: calc(var(--u) * 3) solid #14B8A6; border-radius: calc(var(--u) * 22);
+  font: 800 calc(var(--u) * 21)/1.25 "Montserrat", "Open Sans", sans-serif; text-align: center;
+  box-shadow: 0 calc(var(--u) * 8) calc(var(--u) * 22) rgba(6, 24, 47, .4);
+  opacity: 0; transform: translateY(calc(var(--u) * 10)) scale(.9); transform-origin: 15% 100%;
+  transition: opacity .35s ease, transform .5s cubic-bezier(.2, 1.5, .4, 1);
+}
+.sc-fala::after {
+  content: ''; position: absolute; left: calc(var(--u) * 22); bottom: calc(var(--u) * -11);
+  width: calc(var(--u) * 18); height: calc(var(--u) * 18); background: #fff;
+  border-right: calc(var(--u) * 3) solid #14B8A6; border-bottom: calc(var(--u) * 3) solid #14B8A6;
+  transform: rotate(45deg); border-bottom-right-radius: calc(var(--u) * 4);
+}
+.sc-fala.is-on { opacity: 1; transform: none; }
+.sc-fala span { display: inline-block; opacity: 0; transform: translateY(.35em); transition: opacity .3s ease, transform .35s ease; }
+.sc-fala.is-on span { opacity: 1; transform: none; transition-delay: calc(var(--i) * .09s); }
+.sc-fala b { color: #0F766E; }
+
+@media (prefers-reduced-motion: reduce) {
+  .sc-pulso, .sc-sol, .sc-raios, .sc-luz, .sc-nota { animation: none; }
+  .sc-pulso, .sc-nota { opacity: 0; }
+  .sc-fala, .sc-fala span { transition: none; }
+}
+@media (max-width: 760px) { .sc-fala { display: none; } }

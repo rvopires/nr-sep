@@ -1,0 +1,393 @@
+{
+  "generatedAt": "2026-12-10T14:12:35.838Z",
+  "items": {
+    "home": {
+      "file": "assets/audio/home.mp3",
+      "text": "Abertura do treinamento. Segurança do trabalho. NR 10, SEP: segurança no Sistema Elétrico de Potência. Curso complementar da NR 10 para quem trabalha no SEP e em suas proximidades. São cinco módulos, com conteúdo completo. Na imagem: uma eletricista de linha viva, sorrindo e acenando de dentro do cesto aéreo, ao lado das torres de transmissão, no pôr do sol."
+    },
+    "menu-1": {
+      "file": "assets/audio/menu-1.mp3",
+      "text": "NR 10, SEP: segurança no Sistema Elétrico de Potência. Conteúdo programático completo. Módulo 1, O Sistema Elétrico de Potência e o setor elétrico. Módulo 2, Organização do trabalho e linha viva. Módulo 3, Técnicas de trabalho no SEP. Módulo 4, EPI, EPC e dispositivos do SEP. Módulo 5, Choque, primeiros socorros e fogo. Módulo 1 de 5 liberado."
+    },
+    "menu-2": {
+      "file": "assets/audio/menu-2.mp3",
+      "text": "NR 10, SEP: segurança no Sistema Elétrico de Potência. Conteúdo programático completo. Módulo 1, O Sistema Elétrico de Potência e o setor elétrico. Módulo 2, Organização do trabalho e linha viva. Módulo 3, Técnicas de trabalho no SEP. Módulo 4, EPI, EPC e dispositivos do SEP. Módulo 5, Choque, primeiros socorros e fogo. Módulo 2 de 5 liberado."
+    },
+    "menu-3": {
+      "file": "assets/audio/menu-3.mp3",
+      "text": "NR 10, SEP: segurança no Sistema Elétrico de Potência. Conteúdo programático completo. Módulo 1, O Sistema Elétrico de Potência e o setor elétrico. Módulo 2, Organização do trabalho e linha viva. Módulo 3, Técnicas de trabalho no SEP. Módulo 4, EPI, EPC e dispositivos do SEP. Módulo 5, Choque, primeiros socorros e fogo. Módulo 3 de 5 liberado."
+    },
+    "menu-4": {
+      "file": "assets/audio/menu-4.mp3",
+      "text": "NR 10, SEP: segurança no Sistema Elétrico de Potência. Conteúdo programático completo. Módulo 1, O Sistema Elétrico de Potência e o setor elétrico. Módulo 2, Organização do trabalho e linha viva. Módulo 3, Técnicas de trabalho no SEP. Módulo 4, EPI, EPC e dispositivos do SEP. Módulo 5, Choque, primeiros socorros e fogo. Módulo 4 de 5 liberado."
+    },
+    "menu-5": {
+      "file": "assets/audio/menu-5.mp3",
+      "text": "NR 10, SEP: segurança no Sistema Elétrico de Potência. Conteúdo programático completo. Módulo 1, O Sistema Elétrico de Potência e o setor elétrico. Módulo 2, Organização do trabalho e linha viva. Módulo 3, Técnicas de trabalho no SEP. Módulo 4, EPI, EPC e dispositivos do SEP. Módulo 5, Choque, primeiros socorros e fogo. Módulo 5 de 5 liberado."
+    },
+    "menu-done": {
+      "file": "assets/audio/menu-done.mp3",
+      "text": "NR 10, SEP: segurança no Sistema Elétrico de Potência. Conteúdo programático completo. Módulo 1, O Sistema Elétrico de Potência e o setor elétrico. Módulo 2, Organização do trabalho e linha viva. Módulo 3, Técnicas de trabalho no SEP. Módulo 4, EPI, EPC e dispositivos do SEP. Módulo 5, Choque, primeiros socorros e fogo. Treinamento concluído. Você finalizou todos os módulos."
+    },
+    "m1-result-pass": {
+      "file": "assets/audio/m1-result-pass.mp3",
+      "text": "Módulo 1 concluído. Título conquistado. SETOR MAPEADO. Você conhece o SEP e quem organiza o setor elétrico."
+    },
+    "m1-result-fail": {
+      "file": "assets/audio/m1-result-fail.mp3",
+      "text": "Desafio não concluído. É necessário acertar o mínimo de questões para avançar. Revise os temas listados na tela e tente novamente."
+    },
+    "m2-result-pass": {
+      "file": "assets/audio/m2-result-pass.mp3",
+      "text": "Módulo 2 concluído. Título conquistado. TRABALHO PLANEJADO. Você sabe organizar o trabalho e o que pede a linha viva."
+    },
+    "m2-result-fail": {
+      "file": "assets/audio/m2-result-fail.mp3",
+      "text": "Desafio não concluído. É necessário acertar o mínimo de questões para avançar. Revise os temas listados na tela e tente novamente."
+    },
+    "m3-result-pass": {
+      "file": "assets/audio/m3-result-pass.mp3",
+      "text": "Módulo 3 concluído. Título conquistado. MÉTODO CERTO. Você reconhece as técnicas de trabalho no SEP."
+    },
+    "m3-result-fail": {
+      "file": "assets/audio/m3-result-fail.mp3",
+      "text": "Desafio não concluído. É necessário acertar o mínimo de questões para avançar. Revise os temas listados na tela e tente novamente."
+    },
+    "m4-result-pass": {
+      "file": "assets/audio/m4-result-pass.mp3",
+      "text": "Módulo 4 concluído. Título conquistado. BEM PROTEGIDO. Você conhece os EPIs, os EPCs e os dispositivos do SEP."
+    },
+    "m4-result-fail": {
+      "file": "assets/audio/m4-result-fail.mp3",
+      "text": "Desafio não concluído. É necessário acertar o mínimo de questões para avançar. Revise os temas listados na tela e tente novamente."
+    },
+    "m5-result-pass": {
+      "file": "assets/audio/m5-result-pass.mp3",
+      "text": "Módulo 5 concluído. Título conquistado. TRABALHADOR SEP. Você conhece os riscos do choque, os primeiros socorros e o fogo."
+    },
+    "m5-result-fail": {
+      "file": "assets/audio/m5-result-fail.mp3",
+      "text": "Desafio não concluído. É necessário acertar o mínimo de questões para avançar. Revise os temas listados na tela e tente novamente."
+    },
+    "m1-cover": {
+      "file": "assets/audio/m1-cover.mp3",
+      "text": "Módulo 1, O Sistema Elétrico de Potência e o setor elétrico. O curso complementar no Anexo III, as instituições que organizam o Setor Elétrico Brasileiro, a geração de energia e as usinas hidroelétricas, e a transmissão e a distribuição, com os níveis de tensão e os componentes… Na imagem: Capa do Módulo 1: O Sistema Elétrico de Potência e o setor elétrico."
+    },
+    "m1-v1": {
+      "file": "assets/audio/m1-v1.mp3",
+      "text": "Vídeo. Abertura: o curso complementar SEP."
+    },
+    "m1-t1": {
+      "file": "assets/audio/m1-t1.mp3",
+      "text": "O curso complementar (Anexo III). Pré-requisito: Curso básico concluído, com aproveitamento satisfatório. Carga horária mínima: 40 horas. Faixa de regra: “Quem trabalha no SEP e em suas proximidades faz o curso básico e o complementar."
+    },
+    "m1-v2": {
+      "file": "assets/audio/m1-v2.mp3",
+      "text": "Vídeo. Quem organiza o setor elétrico brasileiro."
+    },
+    "m1-t2": {
+      "file": "assets/audio/m1-t2.mp3",
+      "text": "As instituições do setor elétrico. As principais instituições que atuam em sintonia com o setor elétrico, para organizar todo o SEB, são: CNPE, CMSE, MME, EPE, ONS, ANEEL e CCEE. Na imagem: Infográfico: AS INSTITUIÇÕES DO SETOR ELÉTRICO, CNPE políticas e diretrizes CMSE monitora o suprimento MME planejamento e políticas públicas EPE estudos e pesquisas ONS opera o SIN CCEE contratos e comercialização ANEEL regula e fiscaliza."
+    },
+    "m1-v3": {
+      "file": "assets/audio/m1-v3.mp3",
+      "text": "Vídeo. Geração de energia: das usinas ao consumo."
+    },
+    "m1-t3": {
+      "file": "assets/audio/m1-t3.mp3",
+      "text": "Matrizes energéticas e usinas hidroelétricas. Pontos principais. Geração: Converter uma forma qualquer de energia em energia elétrica. Na imagem: Geração. Matrizes energéticas: Hidráulica, gás, petróleo, biomassa, carvão mineral, nuclear, eólica e fotovoltaica. Na imagem: Matrizes energéticas. Usina a fio d’água: Usa diretamente a vazão do rio. Ex.: Belo Monte (PA). Na imagem: Usina a fio d’água. Usina com acumulação: Tem reservatório próprio de regularização. Ex.: Itaipu. Na imagem: Usina com acumulação."
+    },
+    "m1-g1": {
+      "file": "assets/audio/m1-g1.mp3",
+      "text": "Usinas reais e o caminho da energia. Fotos do material: duas usinas hidroelétricas brasileiras e o caminho da energia, da produção à distribuição. Nas fotos: Usina de Porto Colômbia, 320 MW; Usina de Marimbondo, 1.440 MW; Produção, transmissão e distribuição."
+    },
+    "m1-v4": {
+      "file": "assets/audio/m1-v4.mp3",
+      "text": "Vídeo. Transmissão e distribuição: tensões e componentes."
+    },
+    "m1-t4": {
+      "file": "assets/audio/m1-t4.mp3",
+      "text": "Níveis de tensão da distribuição. Tensão primária: Usualmente 13,8 kV. Também 23 kV e 34,5 kV, entre outros. Tensão secundária: 220/127 V e 380/220 V. Faixa de regra: “Na estação de distribuição, a tensão costuma ser abaixada para 13,8 kV."
+    },
+    "m1-t5": {
+      "file": "assets/audio/m1-t5.mp3",
+      "text": "Componentes do sistema de distribuição. Os principais componentes do sistema elétrico de distribuição: redes primárias; redes secundárias; ramais de serviço e entrada; medidores; transformadores de distribuição; capacitores e reguladores de rede. Na imagem: Infográfico: COMPONENTES DA DISTRIBUIÇÃO, Redes primárias Redes secundárias Ramais de serviço e de entrada Medidores Transformadores de distribuição Capacitores e reguladores de rede."
+    },
+    "m1-quiz-intro": {
+      "file": "assets/audio/m1-quiz-intro.mp3",
+      "text": "Desafio, Quem Faz o Quê. Centro de operação: ligue cada sigla do setor elétrico à sua função. Cada ligação certa energiza uma linha do mapa. Mínimo de 1 acerto para avançar."
+    },
+    "m1-match": {
+      "file": "assets/audio/m1-match.mp3",
+      "text": "Quem faz o quê. Toque em uma sigla e depois na função certa."
+    },
+    "m2-cover": {
+      "file": "assets/audio/m2-cover.mp3",
+      "text": "Módulo 2, Organização do trabalho e linha viva. As rotinas de trabalho junto à concessionária, o planejamento em seis passos, o trabalho em equipe, o RTI, o que é a linha viva, quem pode trabalhar nela, o teste das ferramentas isolantes e a linha morta. Na imagem: Capa do Módulo 2: Organização do trabalho e linha viva."
+    },
+    "m2-v5": {
+      "file": "assets/audio/m2-v5.mp3",
+      "text": "Vídeo. Rotinas de trabalho e planejamento."
+    },
+    "m2-t1": {
+      "file": "assets/audio/m2-t1.mp3",
+      "text": "Rotinas de trabalho na concessionária. Pontos principais. Instalações desenergizadas: Trabalho com a instalação desenergizada. Na imagem: Instalações desenergizadas. Liberação para serviços: Análise de risco (AR) e permissão de trabalho (PT). Na imagem: Liberação para serviços. Sinalização: Área e equipamentos sinalizados. Na imagem: Sinalização. Inspeções: Áreas, serviços, ferramental e equipamentos. Na imagem: Inspeções."
+    },
+    "m2-t2": {
+      "file": "assets/audio/m2-t2.mp3",
+      "text": "Planejamento em 6 passos. Planejamento: 1 - Trace o objetivo principal; 2 - Crie metas realísticas; 3 - Liste todas as tarefas necessárias; 4 - Divida as tarefas complexas individuais e coletivas em partes menores; 5 - Torne seu plano de ação visual;. Na imagem: Infográfico: PLANEJAMENTO EM 6 PASSOS, 1. Trace o objetivo principal 2. Crie metas realistas 3. Liste todas as tarefas 4. Divida as tarefas complexas 5. Torne o plano visual 6. Acompanhe o andamento."
+    },
+    "m2-v6": {
+      "file": "assets/audio/m2-v6.mp3",
+      "text": "Vídeo. Trabalho em equipe e o RTI."
+    },
+    "m2-t3": {
+      "file": "assets/audio/m2-t3.mp3",
+      "text": "Trabalho em equipe: 8 dicas. Trabalho em equipe: 1 - Seja paciente. Nem sempre é fácil conciliar opiniões diversas, afinal “cada cabeça uma sentença”; 2 - Aceite as ideias dos outros; 3 - Não critique os colegas; 4 - Saiba dividir; 5 - Trabalhe;. Na imagem: Infográfico: TRABALHO EM EQUIPE, Seja paciente Aceite as ideias dos outros Não critique os colegas Saiba dividir Trabalhe Seja participativo e solidário Dialogue Planeje."
+    },
+    "m2-t4": {
+      "file": "assets/audio/m2-t4.mp3",
+      "text": "RTI: Relatório Técnico das Instalações Elétricas. Não conformidades: Levantadas numa inspeção completa das instalações. Documentação da NR 10: Verificada junto com as medidas de controle do risco. RTI em cabines primárias, subestações, painéis e instalações prediais."
+    },
+    "m2-v7": {
+      "file": "assets/audio/m2-v7.mp3",
+      "text": "Vídeo. Linha viva: o que é e quem pode trabalhar."
+    },
+    "m2-t5": {
+      "file": "assets/audio/m2-t5.mp3",
+      "text": "Quem pode trabalhar em linha viva. A linha viva foi criada e desenvolvida com o objetivo de proteger e capacitar os profissionais que trabalham em contato direto com redes energizadas. Na imagem: Infográfico: LINHA VIVA QUEM PODE, Treinamento e qualificação específicos Curso básico e complementar da NR 10 3 anos como eletricista de linha morta Habilidade manual e coordenação motora Temperamento tranquilo Avaliação física e psicológica."
+    },
+    "m2-v8": {
+      "file": "assets/audio/m2-v8.mp3",
+      "text": "Vídeo. Ferramentas isolantes e linha morta."
+    },
+    "m2-t6": {
+      "file": "assets/audio/m2-t6.mp3",
+      "text": "Testes das ferramentas isolantes e linha morta. Testes periódicos: Pelo fabricante, pela empresa ou, na falta deles, uma vez por ano, pelas normas técnicas. Linha morta: Só depois da desenergização do item 10.5. Faixa de regra: “Linha morta: depois da desenergização (item 10.5) e considerando chuvas, raios, altura e animais peçonhentos."
+    },
+    "m2-quiz-intro": {
+      "file": "assets/audio/m2-quiz-intro.mp3",
+      "text": "Desafio, Plano em Ordem. Ordem de serviço: toque nos seis passos do planejamento na ordem certa e leve o carimbo de aprovado. Mínimo de 1 acerto para avançar."
+    },
+    "m2-order": {
+      "file": "assets/audio/m2-order.mp3",
+      "text": "Plano em ordem. Toque nos passos na ordem em que o planejamento é feito."
+    },
+    "m3-cover": {
+      "file": "assets/audio/m3-cover.mp3",
+      "text": "Módulo 3, Técnicas de trabalho no SEP. As quatro técnicas de trabalho no SEP: o método a distância, o método ao contato, o método ao potencial e a técnica de segurança para painéis e cubículos. Na imagem: Capa do Módulo 3: Técnicas de trabalho no SEP."
+    },
+    "m3-v9": {
+      "file": "assets/audio/m3-v9.mp3",
+      "text": "Vídeo. As técnicas de trabalho e o método a distância."
+    },
+    "m3-t1": {
+      "file": "assets/audio/m3-t1.mp3",
+      "text": "As 4 técnicas de trabalho no SEP. A técnica de trabalho com linha energizada (linha viva) deve ser realizada mediante a adoção de procedimentos que garantam a segurança dos trabalhadores. As atividades podem se desenvolver pelos métodos: 1º linha viva, método a distância;. Na imagem: Infográfico: TÉCNICAS DE TRABALHO NO SEP, 1. Método a distância 2. Método ao contato 3. Método ao potencial 4. Painéis e cubículos."
+    },
+    "m3-t2": {
+      "file": "assets/audio/m3-t2.mp3",
+      "text": "Método a distância. Potencial de terra: Escada isolada e ferramentas na ponta de bastões isolantes. Redes até 69 kV: Condutores afastados com moitões, bastões e suportes. Faixa de regra: “Em qualquer classe de tensão: distância adequada de trabalho."
+    },
+    "m3-v10": {
+      "file": "assets/audio/m3-v10.mp3",
+      "text": "Vídeo. O método ao contato."
+    },
+    "m3-v11": {
+      "file": "assets/audio/m3-v11.mp3",
+      "text": "Vídeo. O método ao potencial."
+    },
+    "m3-t3": {
+      "file": "assets/audio/m3-t3.mp3",
+      "text": "Distância, contato e potencial. Pontos principais. A distância: No potencial de terra, com bastões isolantes. Na imagem: A distância. Ao contato: Potencial intermediário, isolado da terra, com luvas e mangas isolantes. Na imagem: Ao contato. Ao potencial: Mesmo potencial da linha, com vestimenta condutora. Na imagem: Ao potencial."
+    },
+    "m3-g1": {
+      "file": "assets/audio/m3-g1.mp3",
+      "text": "As técnicas em campo. Fotos reais do material: a linha morta e os três métodos de trabalho em linha viva. Nas fotos: Linha morta: equipe com escada e caminhão; A distância: ferramentas na ponta de bastões isolantes; Ao contato: eletricistas isolados no cesto; Ao contato: luvas e mangas isolantes; Ao potencial: eletricista levado de helicóptero; Ao potencial: no mesmo potencial da linha."
+    },
+    "m3-v12": {
+      "file": "assets/audio/m3-v12.mp3",
+      "text": "Vídeo. Painéis e cubículos."
+    },
+    "m3-t4": {
+      "file": "assets/audio/m3-t4.mp3",
+      "text": "Antes de abrir painéis e cubículos. Manutenções em painéis e cubículos são atividades em que os trabalhadores ficam expostos aos riscos de choque elétrico e arco elétrico. Deve-se priorizar a segurança em primeiro lugar. Na imagem: Infográfico: ANTES DE ABRIR PAINÉIS E CUBÍCULOS, Examine o ambiente de trabalho Defina onde ficam o medidor e os equipamentos Riscos ambientais galhos, animais, água Ferramentas bem isoladas Rota de fuga definida."
+    },
+    "m3-quiz-intro": {
+      "file": "assets/audio/m3-quiz-intro.mp3",
+      "text": "Desafio, Qual é o Método?. Escala de potencial: em cada pergunta, escolha o método certo e veja onde o eletricista fica, entre a terra e a rede. Mínimo de 3 acertos para avançar."
+    },
+    "m3-q1": {
+      "file": "assets/audio/m3-q1.mp3",
+      "text": "Em qual método o eletricista trabalha no potencial de terra, com ferramentas na ponta de bastões isolantes? Opção 1: Método ao potencial. Opção 2: Método a distância. Opção 3: Método ao contato. Na imagem: Poste de rede de distribuição numa rua limpa, com uma escada encostada e bastões isolantes apoiados ao lado, sem pessoas."
+    },
+    "m3-q2": {
+      "file": "assets/audio/m3-q2.mp3",
+      "text": "Em qual método o eletricista fica no mesmo potencial da rede, usando vestimenta condutora? Opção 1: Método ao potencial. Opção 2: Método a distância. Opção 3: Método ao contato. Na imagem: Torre de linha de transmissão sob céu limpo, vista de baixo, sem pessoas."
+    },
+    "m3-q3": {
+      "file": "assets/audio/m3-q3.mp3",
+      "text": "No método ao contato, em que potencial os eletricistas ficam? Opção 1: No mesmo potencial da rede. Opção 2: No potencial de terra, sem isolação. Opção 3: Em um potencial intermediário, isolados do potencial de terra. Na imagem: Caminhão branco com cesto aéreo recolhido, estacionado numa rua arborizada, sem pessoas."
+    },
+    "m3-q4": {
+      "file": "assets/audio/m3-q4.mp3",
+      "text": "No método ao potencial, o que o eletricista faz antes de usar a cadeira isolada, a escada, a cesta aérea ou o andaime? Opção 1: Só confere se estão limpos. Opção 2: Testa o isolamento com um microamperímetro. Opção 3: Nada: por serem isolados, não precisam de teste. Na imagem: Cadeira isolada e escada isolada apoiadas no pátio de uma subestação, sem pessoas."
+    },
+    "m4-cover": {
+      "file": "assets/audio/m4-cover.mp3",
+      "text": "Módulo 4, EPI, EPC e dispositivos do SEP. Os EPIs específicos do SEP (Anexo I da NR 6), os EPCs usados no SEP e em suas proximidades, os dispositivos de manobra, os detectores de tensão e os dispositivos de isolação. Na imagem: Capa do Módulo 4: EPI, EPC e dispositivos do SEP."
+    },
+    "m4-v13": {
+      "file": "assets/audio/m4-v13.mp3",
+      "text": "Vídeo. Os EPIs do SEP."
+    },
+    "m4-t1": {
+      "file": "assets/audio/m4-t1.mp3",
+      "text": "Os EPIs do SEP (Anexo I da NR 6). Para trabalhar devidamente isolado (protegido), o eletricista deverá utilizar EPI e EPC adequados ao nível de tensão, tais como botas, luvas, mangas isolantes e coberturas e mantas isolantes. Na imagem: Infográfico: OS EPIs DO SEP, Calçado condutivo Botina de couro Luva de raspa e vaqueta Vestimenta para arco elétrico Vestimenta condutiva Capuz balaclava antichama Luva isolante de borracha Luva de cobertura."
+    },
+    "m4-g1": {
+      "file": "assets/audio/m4-g1.mp3",
+      "text": "Os EPIs do SEP na prática. Fotos reais dos EPIs do Anexo I da NR 6 citados no material. Nas fotos: Calçado de proteção tipo condutivo; Calçado tipo botina de couro; Luva de raspa e vaqueta; Luva isolante de borracha; Luva de cobertura; Vestimenta para arco elétrico; Vestimenta condutiva; Capuz balaclava antichama."
+    },
+    "m4-v14": {
+      "file": "assets/audio/m4-v14.mp3",
+      "text": "Vídeo. Os EPCs do SEP."
+    },
+    "m4-t2": {
+      "file": "assets/audio/m4-t2.mp3",
+      "text": "Os EPCs do SEP. Pontos principais. Grade metálica dobrável: Delimita a área de trabalho. Na imagem: Grade metálica dobrável. Banqueta isolante: Isola do potencial da terra. Na imagem: Banqueta isolante. Cone e fita de sinalização: Sinalizam a área. Na imagem: Cone e fita de sinalização. Cobertura e manta isolante: Cobrem as partes energizadas perto do ponto de trabalho. Na imagem: Cobertura e manta isolante."
+    },
+    "m4-g2": {
+      "file": "assets/audio/m4-g2.mp3",
+      "text": "Os EPCs do SEP na prática. Fotos reais dos EPCs citados no material. Nas fotos: Grade metálica dobrável; Banqueta isolante; Cone de sinalização; Fita de sinalização; Cobertura isolante; Manta isolante."
+    },
+    "m4-v15": {
+      "file": "assets/audio/m4-v15.mp3",
+      "text": "Vídeo. Dispositivos de manobra e detectores de tensão."
+    },
+    "m4-t3": {
+      "file": "assets/audio/m4-t3.mp3",
+      "text": "Dispositivos de manobra. Pontos principais. Bastões: De fibra de vidro, com mosquetão, e telescópico. Com teste de isolação. Na imagem: Bastões. DAC (LoadBuster): Dispositivo de abertura sob carga. Na imagem: DAC (LoadBuster). Detectores de tensão: Por aproximação e por contato. Na imagem: Detectores de tensão."
+    },
+    "m4-v16": {
+      "file": "assets/audio/m4-v16.mp3",
+      "text": "Vídeo. Dispositivos de isolação."
+    },
+    "m4-t4": {
+      "file": "assets/audio/m4-t4.mp3",
+      "text": "Dispositivos de isolação. Coberturas isolantes: Flexível classe 4, para isolador de pino e para isolador de disco. Limpos e bem guardados: Sujeira e umidade podem torná-los condutivos. Faixa de regra: “Inspecione a cada uso. Guarde limpo e seco."
+    },
+    "m4-g3": {
+      "file": "assets/audio/m4-g3.mp3",
+      "text": "Dispositivos de manobra e de isolação. Fotos reais do material: bastões, detectores, o teste dos bastões e as coberturas isolantes, normalmente laranja. Nas fotos: Bastão de fibra de vidro e mosquetão; Bastão telescópico; DAC (LoadBuster); Detector de tensão por aproximação; Detector de tensão por contato; Teste de isolação dos bastões; Cobertura flexível classe 4; Cobertura para isolador pino; Cobertura para isolador disco."
+    },
+    "m4-quiz-intro": {
+      "file": "assets/audio/m4-quiz-intro.mp3",
+      "text": "Desafio, EPI ou EPC?. Almoxarifado do SEP: guarde cada item no armário certo, EPI ou EPC. Mínimo de 1 acerto para avançar."
+    },
+    "m4-sort": {
+      "file": "assets/audio/m4-sort.mp3",
+      "text": "EPI ou EPC?. Arraste: direita = EPI esquerda = EPC."
+    },
+    "m5-cover": {
+      "file": "assets/audio/m5-cover.mp3",
+      "text": "Módulo 5, Choque, primeiros socorros e fogo. A lei de Ohm e a potência que vira calor no corpo, os sinais de hemorragia, a classificação das queimaduras, a RCP, o quadrado do fogo, a transmissão do calor, os métodos de extinção e o encerramento. Na imagem: Capa do Módulo 5: Choque, primeiros socorros e fogo."
+    },
+    "m5-v17": {
+      "file": "assets/audio/m5-v17.mp3",
+      "text": "Vídeo. A lei de Ohm e o choque elétrico."
+    },
+    "m5-t1": {
+      "file": "assets/audio/m5-t1.mp3",
+      "text": "A lei de Ohm. V = R ou I: Tensão (V) = resistência (Ω) ou corrente (A). P = R ou I²: A potência dissipada vira calor no corpo."
+    },
+    "m5-g1": {
+      "file": "assets/audio/m5-g1.mp3",
+      "text": "Improvisos que causam acidentes. Fotos reais de situações de risco: nenhum desses trabalhos segue a NR 10. Observe o que está errado em cada uma. Nas fotos: Em cima de tambores empilhados, no poste; Escada deitada sobre um vão; Escada no poste apoiada num rolo compactador; Andando sobre o cabo da linha de transmissão."
+    },
+    "m5-g2": {
+      "file": "assets/audio/m5-g2.mp3",
+      "text": "O que o choque elétrico faz. Fotos reais de acidentes com eletricidade. As imagens são fortes: toque em cada uma só se quiser ver. Nas fotos: Luvas isolantes queimadas pelo arco; Dedos queimados pela corrente; Queimadura elétrica na mão; Ponto de saída da corrente, no pé; Braço queimado, em atendimento; Vítima presa entre os cabos, no poste; Eletricista desacordado no cesto."
+    },
+    "m5-v18": {
+      "file": "assets/audio/m5-v18.mp3",
+      "text": "Vídeo. Primeiros socorros: sinais de hemorragia e queimaduras."
+    },
+    "m5-t2": {
+      "file": "assets/audio/m5-t2.mp3",
+      "text": "Sinais de hemorragia. Sangue pela boca (com vômito ou saliva), nas fezes ou na urina. Sangue pela vagina ou pelo ânus. Pulso rápido. Pele fria e úmida. Pupilas dilatadas. Vômito e náuseas. Costelas fraturadas ou afundamento no peito. Na imagem: Maleta de primeiros socorros aberta sobre uma mesa, com gazes, ataduras e luvas, numa subestação ao entardecer."
+    },
+    "m5-t3": {
+      "file": "assets/audio/m5-t3.mp3",
+      "text": "Queimaduras: classificação. Pontos principais. 1º grau. Na imagem: 1º grau. 2º grau. Na imagem: 2º grau. 3º grau. Na imagem: 3º grau. 4º grau. Na imagem: 4º grau."
+    },
+    "m5-v19": {
+      "file": "assets/audio/m5-v19.mp3",
+      "text": "Vídeo. Ressuscitação cardiopulmonar (RCP)."
+    },
+    "m5-t4": {
+      "file": "assets/audio/m5-t4.mp3",
+      "text": "RCP passo a passo. RCP: consiste na combinação de respiração artificial com compressões externas sobre o peito. Na imagem: Infográfico: RCP PASSO A PASSO, 1. Energia desligada antes de tocar 2. Verifique se está consciente 3. Chame o pronto-socorro 4. Deite a pessoa de costas 5. Abra as vias aéreas 6. Respiração espere 3 a 5 segundos 7. Efetue 30 compressões 8. Verifique o pulso."
+    },
+    "m5-g3": {
+      "file": "assets/audio/m5-g3.mp3",
+      "text": "Resgate do eletricista acidentado. Fotos reais do material: bombeiros e eletricistas retiram a vítima do cesto aéreo. Nas fotos: Equipe de resgate no cesto aéreo; A vítima é retirada do cesto."
+    },
+    "m5-v20": {
+      "file": "assets/audio/m5-v20.mp3",
+      "text": "Vídeo. O fogo: quadrado do fogo, calor e extinção."
+    },
+    "m5-t5": {
+      "file": "assets/audio/m5-t5.mp3",
+      "text": "O quadrado do fogo. Triângulo do fogo: fogo, calor, comburente, material combustível. Na imagem: Infográfico: QUADRADO DO FOGO, Combustível Oxigênio (comburente) Calor Reação em cadeia."
+    },
+    "m5-t6": {
+      "file": "assets/audio/m5-t6.mp3",
+      "text": "Transmissão do calor. Pontos principais. Condução: De molécula em molécula, como no aquecimento dos metais. Na imagem: Condução. Convecção: O ar quente ocupa o espaço do ar frio. Na imagem: Convecção. Irradiação: Por ondas caloríficas. Na imagem: Irradiação."
+    },
+    "m5-t7": {
+      "file": "assets/audio/m5-t7.mp3",
+      "text": "Métodos de extinção e agentes extintores. Pontos principais. Abafamento: Tira o oxigênio (comburente). Na imagem: Abafamento. Resfriamento: Tira o calor. Na imagem: Resfriamento. Retirada do material: Tira o combustível. Na imagem: Retirada do material."
+    },
+    "m5-g4": {
+      "file": "assets/audio/m5-g4.mp3",
+      "text": "Agentes extintores. Extintores de vários tipos e tamanhos: cada um serve a uma classe de fogo. Nas fotos: Extintores portáteis e sobre rodas."
+    },
+    "m5-v21": {
+      "file": "assets/audio/m5-v21.mp3",
+      "text": "Vídeo. Encerramento: a segurança é dever de todos."
+    },
+    "m5-quiz-intro": {
+      "file": "assets/audio/m5-quiz-intro.mp3",
+      "text": "Desafio, Duelo do SEP. Duelo contra o risco: responda sim ou não. Cada acerto tira energia do risco; cada erro tira a sua. Mínimo de 5 acertos para avançar."
+    },
+    "m5-d1": {
+      "file": "assets/audio/m5-d1.mp3",
+      "text": "Quem tem só o curso básico pode fazer serviço de linha viva. Opção 1: Sim. Opção 2: Não."
+    },
+    "m5-d2": {
+      "file": "assets/audio/m5-d2.mp3",
+      "text": "Para a linha viva, pede-se no mínimo 3 anos de experiência como eletricista de linha morta. Opção 1: Sim. Opção 2: Não. Na imagem: Para a linha viva, pede-se no mínimo 3 anos de experiência…."
+    },
+    "m5-d3": {
+      "file": "assets/audio/m5-d3.mp3",
+      "text": "Os dispositivos de isolação devem ser inspecionados a cada uso e guardados limpos e secos. Opção 1: Sim. Opção 2: Não. Na imagem: Os dispositivos de isolação devem ser inspecionados a cada…."
+    },
+    "m5-d4": {
+      "file": "assets/audio/m5-d4.mp3",
+      "text": "O quadrado do fogo acrescenta a reação em cadeia ao triângulo do fogo. Opção 1: Sim. Opção 2: Não. Na imagem: O quadrado do fogo acrescenta a reação em cadeia ao…."
+    },
+    "m5-d5": {
+      "file": "assets/audio/m5-d5.mp3",
+      "text": "O resfriamento apaga o fogo tirando o combustível. Opção 1: Sim. Opção 2: Não."
+    },
+    "m5-d6": {
+      "file": "assets/audio/m5-d6.mp3",
+      "text": "Num acidente com eletricidade, você pode tocar na vítima antes de a energia ser desligada. Opção 1: Sim. Opção 2: Não. Na imagem: Num acidente com eletricidade, você pode tocar na vítima…."
+    },
+    "m5-finale": {
+      "file": "assets/audio/m5-finale.mp3",
+      "text": "Certificado de conclusão. Parabéns. Você concluiu o treinamento NR 10 – SEP: segurança no Sistema Elétrico de Potência. No SEP, planejar e se proteger vem antes de tocar. Na imagem: Capa de parabéns, conclusão do treinamento."
+    }
+  }
+}
